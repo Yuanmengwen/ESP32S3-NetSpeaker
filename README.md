@@ -2,7 +2,7 @@
  小智 AI 玩腻了？？快把你的 ESP32-S3 改造成一套完整的局域网网络音响系统。
 # NetSpeaker 🎵
 
-**感谢抖音赛博太白送我的这一块用料豪华的ESP32S3板子**
+**感谢抖音[赛博太白](https://github.com/TranBinh2311/xiaozhi-deskemoji-gesture-music-taibai)送我的这一块用料豪华的ESP32S3板子**
 
 **把你的 ESP32-S3 改造成一套完整的局域网网络音响系统。**
 
