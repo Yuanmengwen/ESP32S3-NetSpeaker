@@ -1,0 +1,13 @@
+{
+  "board_ip": "192.168.10.9",
+  "tx_enabled": true,
+  "rx_enabled": true,
+  "capture_name": "",
+  "mic_out_name": "",
+  "recv_enabled": false,
+  "recv_path": "C:\\Users\\window\\Desktop\\CodeEsp32S3\\XiaozhiAI_SaiboTaibai\\NetSpeaker\\pc\\uplink.wav",
+  "down_rate": 16000,
+  "down_period_ms": 20,
+  "up_rate": 16000,
+  "up_period_ms": 20
+}
